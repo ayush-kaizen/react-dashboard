@@ -1,0 +1,37 @@
+.news-widget .news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.news-item {
+  padding: 15px;
+  border-left: 3px solid #667eea;
+  background: #f9f9f9;
+  border-radius: 5px;
+  transition: background 0.3s;
+  cursor: pointer;
+}
+
+.news-item:hover {
+  background: #f0f0f0;
+}
+
+.news-item h3 {
+  color: #333;
+  font-size: 1rem;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.news-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #999;
+}
+
+.source {
+  font-weight: 600;
+  color: #667eea;
+}
